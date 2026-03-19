@@ -1,0 +1,1 @@
+dziedzina łącząca teoretyczny wywiad elektrotechniki w około danego projektu, informatyczne metody hardware hackingu z inżynierią wsteczną czy red teamowymi narzędziami do badań w trakcie testrunów i proceduralną algorytmikę serwisowania urządzeń elektronicznych dzięki toolkitom DIY czy dobrym praktykom zwinnego szybkiego wnioskowania rozwiązaniowego
